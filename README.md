@@ -27,7 +27,7 @@ Only accepted hypotheses are turned into RDF. The mapping file is plain JSON, so
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/vocabridge.git
+git clone https://github.com/CyberKun/vocabridge.git
 cd vocabridge
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

@@ -5,7 +5,7 @@ Thank you for helping. All contributions are welcome: bug reports, documentation
 ## Set up
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/vocabridge.git
+git clone https://github.com/CyberKun/vocabridge.git
 cd vocabridge
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

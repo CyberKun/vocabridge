@@ -17,7 +17,7 @@ from .cache import FileCache
 
 ENDPOINT = "https://query.wikidata.org/sparql"
 USER_AGENT = (f"vocabridge/{__version__} "
-              "(https://github.com/YOUR-USERNAME/vocabridge; vocabulary discovery)")
+              "(https://github.com/CyberKun/vocabridge; vocabulary discovery)")
 
 # Wikidata classes whose instances (or instances of subclasses) count as vocabularies.
 DEFAULT_CLASSES = {
